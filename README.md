@@ -1,5 +1,11 @@
 # @bloombug/jest-money
 
+> **Deprecated.** This package is no longer maintained. `@bloombug/money` 5
+> needs no custom matchers: `toEqual(Money('10'))` compares amount and
+> currency, and `String(money)` gives an exact `'10.00 USD'` for readable
+> assertions. See
+> [Testing](https://macdonaldr93.github.io/bloombug-money/#/?id=testing).
+
 Jest matchers for [@bloombug/money](https://github.com/macdonaldr93/bloombug-money).
 
 ## Installation
